@@ -1,0 +1,64 @@
+<!-- Define que estamos usando HTML5 -->
+<!DOCTYPE html>
+
+<!-- Idioma da página -->
+<html lang="pt-br">
+
+<head>
+    <!-- Configuração de caracteres -->
+    <meta charset="UTF-8">
+
+    <!-- Responsividade para celular -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Título da aba -->
+    <title>Pokedex API</title>
+
+    <!-- Ligando o arquivo CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Container principal -->
+    <div class="container">
+
+        <!-- Título -->
+        <h1>Pokedex API</h1>
+
+        <!-- Área de pesquisa -->
+        <div class="search-area">
+
+            <!-- Input para digitar o nome do pokemon -->
+            <input 
+                type="text" 
+                id="pokemonInput"
+                placeholder="Digite o nome do pokemon"
+            >
+
+            <!-- Botão pesquisar -->
+            <button id="searchBtn">
+                Pesquisar
+            </button>
+
+            <!-- Botão listar -->
+            <button id="listBtn">
+                Listar Pokemons
+            </button>
+
+        </div>
+
+        <!-- Área onde os pokemons aparecerão -->
+        <div id="pokemonContainer">
+
+            <!-- Conteúdo será criado pelo JavaScript -->
+
+        </div>
+
+    </div>
+
+    <!-- Ligando o arquivo JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
